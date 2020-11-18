@@ -1,0 +1,17 @@
+=Findings=
+==Choosing one way to do it==
+Sadly I found out that the way to do it I knew is being deprecated:
+https://docs.unity3d.com/Manual/UNetOverview.html
+{|
+|[[https://user-images.githubusercontent.com/6709970/99446104-e83fe480-2961-11eb-8a91-2d1ab5a128bb.png]]
+|}
+Because of this, I decided it is a good idea to take it as an opportunity to check the best one in the market right now. Looking for that I found this report:
+https://blogs.unity3d.com/2020/09/08/choosing-the-right-netcode-for-your-game/
+{|
+|[[https://user-images.githubusercontent.com/6709970/99446115-eaa23e80-2961-11eb-8ef0-1669ad7a4503.png]]
+|}
+After reading a little bit about it, I decided to try MLAPI: https://mlapi.network/wiki/library-initialization/
+==Testing==
+To do so, I decided to try these two guides to get an idea of how to use it:<br/>
+https://www.youtube.com/watch?v=-nS1gqSk458<br/>
+https://www.youtube.com/watch?v=vUYi__DrxZw<br/>
